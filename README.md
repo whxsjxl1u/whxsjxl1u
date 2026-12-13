@@ -1,16 +1,18 @@
-## Hi there 👋
+# whxsjxl1u
 
-<!--
-**whxsjxl1u/whxsjxl1u** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm whxsjxl1u. I build small tools and keep notes on the way.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `whxsjxl1u-labs` — scratch space for experiments (Python / TypeScript)
+- reading a lot of CPython internals lately
+
+## Notes
+
+```text
+editor   : vscode + vim keybindings
+os       : windows / linux
+focus    : tooling, automation, small CLIs
+```
+
+<sub>Learning in public, one commit at a time.</sub>
